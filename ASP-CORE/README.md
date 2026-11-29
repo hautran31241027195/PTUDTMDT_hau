@@ -4,7 +4,7 @@
 - **Họ và tên:** Trần Lê Như Hậu
 - **MSSV:** 31241027195
 - **Môn học:** Phát triển ứng dụng Thương mại điện tử
-- **Website triển khai trực tuyến:** [http://uehptudw31241027195.somee.com/]
+- **Website triển khai trực tuyến:** [http://uehptudw31241027195.somee.com/](url)
 
 ---
 
