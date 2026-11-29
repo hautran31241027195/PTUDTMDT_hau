@@ -6,9 +6,6 @@
 - Lớp học phần: 26C1INF50902702
 - GitHub cá nhân: [https://github.com/hautran31241027195](url)
 
-## Mục tiêu
-Hoàn thành Lab 07, Lab 08, Lab 09 và Lab 10 theo tài liệu thực hành. Mỗi Exercise được tổ chức thành một thư mục riêng có `index.html`, `style.css` và `script.js` khi cần thiết.
-
 ## Cấu trúc thư mục
 ```text
 PTUDTMDT_hau-main/
@@ -20,7 +17,7 @@ PTUDTMDT_hau-main/
 ├── images/
 │   └── Ảnh thẻ.jpg
 │
-├── Các bài thực hành trước đó/
+├── BaiTap-Tuan3/
 │   ├── index.html
 │   ├── BaiTap1/ ...  BaiTap9/
 │   │   └── BaiTap1.html ... BaiTap9.html
@@ -69,6 +66,46 @@ PTUDTMDT_hau-main/
         ├── css/
         ├── images/
         └── js/
+├── .gitignore
+└── ASP-CORE/
+    ├── README.md
+    ├── SourceCode/
+    │   └── 31241027195_TranLeNhuHau/
+    │       ├── Areas/
+    │       │   └── Identity/
+    │       ├── Controllers/
+    │       │   ├── GenresController.cs
+    │       │   ├── HomeController.cs
+    │       │   └── MoviesController.cs
+    │       ├── Data/
+    │       │   └── ApplicationDbContext.cs
+    │       ├── Extension/
+    │       │   ├── EmailServiceNew.cs
+    │       │   └── SessionExtensions.cs
+    │       ├── Migrations/
+    │       ├── Models/
+    │       │   ├── ChiTietHoaDon.cs
+    │       │   ├── ErrorViewModel.cs
+    │       │   ├── Genre.cs
+    │       │   ├── HoaDon.cs
+    │       │   ├── Movie.cs
+    │       │   └── ShippingDetail.cs
+    │       ├── Properties/
+    │       │   └── launchSettings.json
+    │       ├── Validation/
+    │       │   ├── CheckDateGreaterThanTodayAttribute.cs
+    │       │   └── GenreAttribute.cs
+    │       ├── Views/
+    │       ├── wwwroot/
+    │       ├── appsettings.example.json
+    │       ├── appsettings.Development.json
+    │       ├── Program.cs
+    │       └── 31241027195_TranLeNhuHau.csproj
+    └── Report/
+        ├── BaiTap_CaNhan_ASP_CORE_LMS.docx
+        └── images/
+            └── (các ảnh minh chứng)
+
 ```
 
 ## Nội dung các Lab
@@ -76,6 +113,7 @@ PTUDTMDT_hau-main/
 - **Lab 08 – JavaScript 1: Language Foundations:** nhúng JavaScript, external script, noscript, Browser Console, String, Date, Math, Array, Function và Object.
 - **Lab 09 – JavaScript 2: DOM and Events:** DOM selection, DOM family relations, tạo/xóa phần tử, event listeners, load event, debugging, form focus/blur và validation.
 - **Lab 10 – JavaScript 3: jQuery:** cài đặt jQuery, selectors, listeners, chèn DOM, animation, GET requests và jqXHR.
+- **Lab ASP.NET Core MVC - Back-end:** Xây dựng Website bán hàng bằng ASP.NET Core MVC (.NET 10) với VS Code.
 
 ## Truy cập GitHub Pages
 
@@ -84,6 +122,7 @@ PTUDTMDT_hau-main/
 - Lab 08: [https://hautran31241027195.github.io/PTUDTMDT_hau/JavaScript-Labs/Lab08/](url)
 - Lab 09: [https://hautran31241027195.github.io/PTUDTMDT_hau/JavaScript-Labs/Lab09/](url)
 - Lab 10: [https://hautran31241027195.github.io/PTUDTMDT_hau/JavaScript-Labs/Lab10/](url)
+- Lab ASP-CORE: [https://hautran31241027195.github.io/PTUDTMDT_hau/ASP-CORE/](url)
 
 ## Hướng dẫn chạy
 1. Mở `index.html` bằng trình duyệt hoặc chạy bằng Live Server.
