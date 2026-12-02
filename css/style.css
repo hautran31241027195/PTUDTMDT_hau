@@ -132,51 +132,74 @@ header p {
    ========================================================================== */
 .card {
     background-color: #ffffff;
-    border: 1px solid #e5e9f2;
-    border-radius: 16px;
-    padding: 22px;
-    box-shadow: 0 8px 24px rgba(26, 36, 80, 0.04);
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #5b5bd6; /* Viền nhấn phía trên tạo điểm nhấn */
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(26, 36, 80, 0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hiệu ứng nổi nhẹ khi di chuột vào thẻ */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(91, 91, 214, 0.14);
+}
+
+.pill {
+    align-self: flex-start; /* Giữ nhãn gọn theo chữ */
+    background-color: #eef0ff;
+    color: #4343a6;
+    padding: 4px 12px;
+    border-radius: 99px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
 }
 
 .card h3 {
-    margin: 10px 0 8px;
-    font-size: 1.25rem;
+    margin: 12px 0 6px;
+    font-size: 1.15rem;
     font-weight: 700;
     color: #172033;
 }
 
-.pill {
-    display: inline-block;
-    background-color: #eef0ff;
-    color: #4343a6;
-    padding: 4px 10px;
-    border-radius: 99px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    text-transform: uppercase;
-}
-
 .muted {
-    color: #65718a;
-    margin: 0 0 18px;
-    font-size: 0.95rem;
+    color: #64748b;
+    margin: 0 0 16px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+
+    /* Giới hạn tối đa 3 dòng để thẻ không bị quá dài gây lệch khoảng trống */
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
 }
 
 .btn {
-    display: inline-block;
-    background-color: #5b5bd6;
-    color: #ffffff;
+    display: block;
+    width: 100%; /* Kéo nút rộng hết thẻ giúp cân đối khoảng trống */
+    text-align: center;
+    background-color: #eef0ff; /* Đổi sang nền nhạt chữ đậm cho tinh tế hơn */
+    color: #4343a6;
     padding: 10px 16px;
     border-radius: 10px;
     font-weight: 700;
-    font-size: 1rem;
+    font-size: 0.92rem;
     text-decoration: none;
-    transition: background-color 0.2s ease;
+    margin-top: auto;
+    transition: all 0.2s ease;
 }
 
 .btn:hover {
-    background-color: #4848b8;
+    background-color: #5b5bd6; /* Đậm lên khi di chuột vào */
+    color: #ffffff;
 }
+
 
 /* ==========================================================================
    6. CHÂN TRANG (FOOTER)
